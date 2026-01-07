@@ -1,0 +1,64 @@
+{
+  "properties": [
+    {
+      "name": "temporal.server.host",
+      "type": "java.lang.String",
+      "description": "Temporal server host address"
+    },
+    {
+      "name": "temporal.server.port",
+      "type": "java.lang.Integer",
+      "description": "Temporal server port"
+    },
+    {
+      "name": "temporal.namespace",
+      "type": "java.lang.String",
+      "description": "Temporal namespace"
+    },
+    {
+      "name": "temporal.task.queue",
+      "type": "java.lang.String",
+      "description": "Temporal task queue name"
+    },
+    {
+      "name": "temporal.retry.initial-interval-seconds",
+      "type": "java.lang.Integer",
+      "description": "Initial retry interval in seconds"
+    },
+    {
+      "name": "temporal.retry.backoff-coefficient",
+      "type": "java.lang.Double",
+      "description": "Retry backoff coefficient"
+    },
+    {
+      "name": "temporal.retry.maximum-interval-seconds",
+      "type": "java.lang.Integer",
+      "description": "Maximum retry interval in seconds"
+    },
+    {
+      "name": "temporal.retry.maximum-attempts",
+      "type": "java.lang.Integer",
+      "description": "Maximum retry attempts"
+    },
+    {
+      "name": "temporal.activity.start-to-close-timeout-seconds",
+      "type": "java.lang.Integer",
+      "description": "Activity start to close timeout in seconds"
+    },
+    {
+      "name": "temporal.activity.schedule-to-close-timeout-seconds",
+      "type": "java.lang.Integer",
+      "description": "Activity schedule to close timeout in seconds"
+    },
+    {
+      "name": "temporal.workflow.execution-timeout-seconds",
+      "type": "java.lang.Integer",
+      "description": "Workflow execution timeout in seconds"
+    },
+    {
+      "name": "temporal.workflow.run-timeout-seconds",
+      "type": "java.lang.Integer",
+      "description": "Workflow run timeout in seconds"
+    }
+  ]
+}
